@@ -1,0 +1,10 @@
+[
+  {"query":"VPN tunnel certificate expired", "expected_docs":["it-connectivity.md"]},
+  {"query":"Wi-Fi DHCP lease", "expected_docs":["it-connectivity.md"]},
+  {"query":"privileged access security approval", "expected_docs":["software-access.md"]},
+  {"query":"quarterly access review reconcile roles", "expected_docs":["software-access.md"]},
+  {"query":"leave request absence dates manager approval", "expected_docs":["leave-guide.md"]},
+  {"query":"laptop charging adapter", "expected_docs":["equipment.md"]},
+  {"query":"critical outage high severity incident coordinator", "expected_docs":["incident-guide.md"]},
+  {"query":"indexing replace stale chunks source deleted", "expected_docs":["knowledge-policy.md"]}
+]
